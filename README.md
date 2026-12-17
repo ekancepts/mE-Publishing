@@ -2,6 +2,10 @@
 
 A Mac app for writing a blog and following the sites you like, made to feel like a small newspaper office.
 
+<img src="docs/screenshot.png" width="880" alt="The Write screen in mE - Publishing: a list of posts on the left, a Markdown draft in the middle and the finished page beside it">
+
+*Writing a post, with the finished page beside it. The blog shown is an example.*
+
 - **Write.** Posts are plain Markdown files in a folder on your Mac, with a live preview of the finished page beside the text. Drop in images, keep drafts, and use focus mode when you only want the words.
 - **Publish.** mE builds your site as plain web pages, shows which files will change, then commits and pushes them with git. Any host that serves a folder of files works, and the app has steps for Netlify, GitHub Pages, Cloudflare Pages, Vercel and your own server.
 - **Read.** Follow RSS, Atom and JSON feeds. The mE Daily lays out the newest stories as a front page. Star articles, write about them, and import your subscriptions as OPML.
