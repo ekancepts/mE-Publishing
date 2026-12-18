@@ -69,7 +69,7 @@ That's the whole language: there are no loops or conditions beyond this. mE writ
 | `pageName` | This page's own name: `home`, `about`, `blog`, `tags`, `tags-travel`, `blog-my-post`, `404`. Needs mE 0.1.1 or later |
 | `ogType` | `article` for posts, `website` for everything else |
 | `published` | A post's date and time, for feeds and share cards. Empty on other pages |
-| `siteTitle`, `siteDescription`, `siteUrl`, `language` | From `ekancepts.json` |
+| `siteTitle`, `siteDescription`, `siteUrl`, `language` | From `site.json` |
 | `year` | The current year, for a copyright line |
 | `css` | The contents of `style.css` |
 | `sky`, `titleCloud`, `navArt`, `skyScript`, `growthLeft`, `growthRight`, `rootsLeft`, `rootsRight` | The starter theme's drawings and the small script that moves the sky. Leave them out if you don't want them |

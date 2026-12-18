@@ -47,7 +47,7 @@ Tables work too:
 
 Drag images onto the editor. Each one is copied into the post's folder and its Markdown line goes in at the cursor. mE then asks for a description: one line that screen readers read aloud and that shows when the picture can't load. You can also add or change it later from the strip of images under the editor.
 
-When the site is built, each image is resized to the widths in `imageWidths` (in `ekancepts.json`) and saved as WebP, or JPEG on Macs that can't write WebP. Browsers pick the size that fits the screen. The original stays beside the post. It isn't put on the site, but it is saved in git, so very large files make the repository large too.
+When the site is built, each image is resized to the widths in `imageWidths` (in `site.json`) and saved as WebP, or JPEG on Macs that can't write WebP. Browsers pick the size that fits the screen. The original stays beside the post. It isn't put on the site, but it is saved in git, so very large files make the repository large too.
 
 An image on the web works as well: `![a heron](https://example.com/heron.jpg)`. It is linked, not copied.
 
