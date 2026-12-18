@@ -76,7 +76,7 @@ Don't edit `_site/` by hand: each build deletes and rewrites it.
 | `postsOnHome` | How many of the newest posts the home page lists in full |
 | `imageWidths` | The widths, in pixels, that images in posts are resized to |
 
-Sites made with mE 0.1.0 have this file under an older name. They keep working as they are, and you can rename the file to `site.json` once you have mE 0.1.1 or later.
+Sites made with mE 0.1.1 or earlier have this file under an older name. They keep working as they are, and you can rename the file to `site.json` once you have mE 0.1.2 or later.
 
 **Settings › General** shows these values. To change them, edit the file in any text editor; you can change the address in **Settings › Publishing** too. The new values take effect at the next build.
 

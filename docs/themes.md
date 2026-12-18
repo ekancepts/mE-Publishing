@@ -15,7 +15,7 @@ site/
 
 ## Adding a logo, favicons and other files
 
-Needs mE 0.1.1 or later.
+Needs mE 0.1.2 or later.
 
 Anything you put in `site/static/` is copied into the built site unchanged, keeping its folder structure. Use it for favicons, a logo, a social card image, or a downloadable file.
 
@@ -66,7 +66,7 @@ That's the whole language: there are no loops or conditions beyond this. mE writ
 | `canonical` | This page's full address. Empty on the 404 page |
 | `body` | The page itself, from `home.html`, `post.html` or `list.html` |
 | `kind` | `home`, `post`, `list` or `page` |
-| `pageName` | This page's own name: `home`, `about`, `blog`, `tags`, `tags-travel`, `blog-my-post`, `404`. Needs mE 0.1.1 or later |
+| `pageName` | This page's own name: `home`, `about`, `blog`, `tags`, `tags-travel`, `blog-my-post`, `404`. Needs mE 0.1.2 or later |
 | `ogType` | `article` for posts, `website` for everything else |
 | `published` | A post's date and time, for feeds and share cards. Empty on other pages |
 | `siteTitle`, `siteDescription`, `siteUrl`, `language` | From `site.json` |
