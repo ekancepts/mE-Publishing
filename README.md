@@ -21,6 +21,10 @@ Needs macOS 14 or later, on Apple silicon or Intel. The app is signed and notari
 
 Publishing also needs git, which comes with Apple's Command Line Tools (`xcode-select --install`), and a git repository you can push to. Reading needs neither.
 
+## How to use it
+
+The [guide](docs/README.md) covers everything: [getting started](docs/getting-started.md), [writing](docs/writing.md), [publishing](docs/publishing.md), [reading](docs/reading.md), [themes](docs/themes.md) (including your own logo and favicons) and [keyboard shortcuts](docs/shortcuts.md).
+
 ## Privacy
 
 mE has no account, no analytics and no server of its own. Your posts stay in your site folder, and your subscriptions and reading history stay on your Mac.
