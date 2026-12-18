@@ -1,6 +1,6 @@
 # Themes
 
-How your site looks is set by the files in its `site/` folder. A new site starts with mE's starter theme: a hand-drawn sky across the top, vines down the sides and a garden at the foot of each page. Change any of these files and the next build, and the preview in Write, use them.
+How your site looks is set by the files in its `site/` folder. A new site starts with mE's starter theme: plain and quiet, with the site's name and a few links at the top, one column of text, and light and dark modes. It uses only typefaces already on the reader's device. Change any of these files and the next build, and the preview in Write, use them.
 
 ```
 site/
@@ -72,7 +72,6 @@ That's the whole language: there are no loops or conditions beyond this. mE writ
 | `siteTitle`, `siteDescription`, `siteUrl`, `language` | From `site.json` |
 | `year` | The current year, for a copyright line |
 | `css` | The contents of `style.css` |
-| `sky`, `titleCloud`, `navArt`, `skyScript`, `growthLeft`, `growthRight`, `rootsLeft`, `rootsRight` | The starter theme's drawings and the small script that moves the sky. Leave them out if you don't want them |
 
 ### Values in the other templates
 
@@ -84,7 +83,7 @@ That's the whole language: there are no loops or conditions beyond this. mE writ
 
 ## Styling one page
 
-`base.html` can put the page's kind and name on the `<body>`:
+The starter's `base.html` puts the page's kind and name on the `<body>`:
 
 ```html
 <body class="kind-{{kind}} page-{{pageName}}">
@@ -101,21 +100,22 @@ Then `style.css` can style a single page. For example, to show a picture above t
 
 ## Colours and dark mode
 
-The starter theme's colours are four values at the top of `style.css`:
+The starter theme's colours are five values at the top of `style.css`:
 
 ```css
 :root {
-  --ink: #111111;    /* text and drawings */
-  --paper: #ffffff;  /* background */
-  --grey: #555555;   /* dates and small print */
-  --rule: #cfcfcf;   /* lines and boxes */
+  --ink: #1d1d1f;     /* text */
+  --paper: #ffffff;   /* background */
+  --grey: #6e6e73;    /* dates, links in the header and small print */
+  --rule: #e2e2e5;    /* lines and code boxes */
+  --accent: #2f5fbf;  /* links */
 }
 @media (prefers-color-scheme: dark) {
-  :root { --ink: #ffffff; --paper: #111111; --grey: #b0b0b0; --rule: #3a3a3a; }
+  :root { --ink: #ececef; --paper: #161618; --grey: #a1a1a6; --rule: #2e2e32; --accent: #8fb0ff; }
 }
 ```
 
-The drawings use the ink colour, so changing these four lines recolours the whole site, light and dark. The night sky has its own colour in `.sky-night`.
+Changing these lines recolours the whole site. The typefaces are set just below them, as `--font-body`, `--font-ui` and `--font-mono`.
 
 ## What a theme can load
 
